@@ -2,6 +2,7 @@ services:
   - type: web
     name: grocery-analytics-dashboard
     runtime: python
+    plan: free
     buildCommand: pip install -r backend/requirements.txt
     startCommand: gunicorn backend.app:app
     healthCheckPath: /health
