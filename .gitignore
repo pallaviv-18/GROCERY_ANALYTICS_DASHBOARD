@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.log
+Grocery_Store_Analytics_Submission.zip

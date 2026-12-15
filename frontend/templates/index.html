@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grocery Store Analytics</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <aside class="sidebar"><div class="brand">🥬 Grocery<span>Insights</span></div>
+    <p class="nav active">▦ &nbsp; Overview</p><p class="nav">▤ &nbsp; Sales analysis</p><p class="nav">▣ &nbsp; Inventory</p>
+    <div class="side-note">FDE Mini Project<br>Sales • Demand • Stock</div>
+  </aside>
+  <main class="main">
+    <header><div><p class="eyebrow">RETAIL PERFORMANCE</p><h1>Grocery Store Dashboard</h1><p class="muted">Understand sales, product demand and inventory.</p></div><span class="live">● Data connected</span></header>
+    <div class="notice">Demo starter data is included. Replace it with your verified Kaggle dataset before presenting results.</div>
+    <section class="kpis">
+      <article class="kpi"><p>Total revenue</p><h2 id="revenue">—</h2><small>Sum of transaction sales</small></article>
+      <article class="kpi"><p>Units sold</p><h2 id="units">—</h2><small>Total quantity</small></article>
+      <article class="kpi"><p>Transactions</p><h2 id="transactions">—</h2><small>Rows in sales table</small></article>
+      <article class="kpi"><p>Products</p><h2 id="products">—</h2><small>Unique product IDs</small></article>
+    </section>
+    <section class="insights" id="insights"></section>
+    <section class="charts">
+      <article class="panel wide"><h3>Daily revenue</h3><canvas id="dailyChart"></canvas></article>
+      <article class="panel"><h3>Revenue by category</h3><canvas id="categoryChart"></canvas></article>
+      <article class="panel"><h3>Top-selling products</h3><canvas id="topChart"></canvas></article>
+      <article class="panel wide"><h3>Inventory levels</h3><canvas id="stockChart"></canvas><p class="muted small">Stock is shown only if available in the imported dataset.</p></article>
+    </section>
+    <section class="panel table-panel">
+      <h3>Recent high-value transactions</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Date</th><th>Product</th><th>Category</th><th>Quantity</th><th>Unit price</th><th>Sales</th></tr></thead>
+          <tbody id="transactionsTable"></tbody>
+        </table>
+      </div>
+    </section>
+    <footer>Grocery Store Sales & Inventory Analysis · FDE Mini Project</footer>
+  </main>
+  <script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+</body></html>

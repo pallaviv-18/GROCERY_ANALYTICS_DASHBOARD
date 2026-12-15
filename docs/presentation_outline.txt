@@ -1,0 +1,14 @@
+PPT OUTLINE (10-12 slides)
+1. Title and team members
+2. Problem statement and objectives
+3. Dataset source, license, date range, rows and columns
+4. Data dictionary
+5. Data quality issues found
+6. Cleaning and preprocessing methodology
+7. EDA and key metrics
+8. At least four visualizations with interpretations
+9. SQLite schema and five SQL queries with outputs
+10. Flask architecture and dashboard screenshots
+11. Results, limitations and recommendations
+12. Conclusion and future scope
+Do not use demo data results as final findings. Replace with actual Kaggle data and rerun scripts.

@@ -1,0 +1,6 @@
+TEAM TASK ALLOCATION
+Karishma (Leader): Kaggle dataset, coordination, integration, README, PPT, final ZIP and deployment.
+Jayanthi: data cleaning, missing values, duplicates, outlier review, inconsistent values and encoding if needed.
+Pallavi: EDA, Matplotlib/Seaborn charts, insights and dashboard UI/Chart.js.
+Madhurya: SQLite schema/loading, at least 5 SQL queries, Flask backend/API.
+All members: test, understand the complete project, verify findings against the actual dataset.

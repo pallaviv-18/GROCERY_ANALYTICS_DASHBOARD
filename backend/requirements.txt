@@ -1,0 +1,2 @@
+Flask>=3.0\npandas>=2.0\nnumpy>=1.24\nmatplotlib>=3.7\nseaborn>=0.13\n
+python-pptx>=1.0\n
