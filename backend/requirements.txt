@@ -1,3 +1,7 @@
-Flask>=3.0\npandas>=2.0\nnumpy>=1.24\nmatplotlib>=3.7\nseaborn>=0.13\n
-python-pptx>=1.0\n
-gunicorn>=21.2\n
+Flask>=3.0
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.13
+python-pptx>=1.0
+gunicorn>=21.2
