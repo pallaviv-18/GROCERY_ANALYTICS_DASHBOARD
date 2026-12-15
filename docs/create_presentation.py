@@ -94,7 +94,7 @@ add_slide("Conclusion and Future Scope", [
     "The project demonstrates cleaning, SQL, visualization and web integration.",
     "Future work: demand forecasting, stock replenishment alerts and role-based reporting.",
     "Deploy the final application after replacing and validating the dataset.",
-])
+])   
 
 output = ROOT / "docs" / "Grocery_Store_Analytics_Project.pptx"
 prs.save(output)
