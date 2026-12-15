@@ -1,9 +1,14 @@
+import os
 from pathlib import Path
 import sqlite3
 from flask import Flask, jsonify, render_template
 ROOT = Path(__file__).resolve().parents[1]
 DB = ROOT / "database" / "grocery_store.db"
 app = Flask(__name__, template_folder="../frontend/templates", static_folder="../frontend/static")
+
+@app.route("/health")
+def health():
+    return jsonify({"status": "ok"})
 
 def query(sql, params=()):
     if not DB.exists():
@@ -71,5 +76,4 @@ def transactions():
         FROM sales ORDER BY Date DESC, Total_Sales DESC LIMIT 25"""))
 
 if __name__ == "__main__":
-    app.run(debug=True)
-
+    app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 5000)), debug=False)

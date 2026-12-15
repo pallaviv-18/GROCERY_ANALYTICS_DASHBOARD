@@ -18,6 +18,12 @@ A starter FDE mini-project built with Python, Pandas, Matplotlib, Seaborn, SQLit
    ```
 4. Open http://127.0.0.1:5000
 
+## Deploy on Render
+1. Push this repository to GitHub.
+2. In Render, select **New > Blueprint** and use this repository.
+3. Render will read `render.yaml` and start the app with Gunicorn.
+4. The deployed health endpoint is `/health`.
+
 ## Dataset note
 `dataset/raw_data.csv` is converted from the attached Parquet dataset `batch_MI-006_2025-01-27.parquet` (189 records). The cleaning pipeline also supports legacy demo data with:
 `Date, Product_ID, Product_Name, Category, Quantity, Unit_Price, Total_Sales, Stock, Supplier`.
